@@ -1,0 +1,14 @@
+gKeep total = (10 + 5) * 2;
+gKeep remainder = 10 % 3;
+gKeep calculation = 100 / 4 + 5;
+gKeep negative = -20 + 5;
+
+say(total);
+say(remainder);
+say(calculation);
+say(negative);
+
+say(10 > 5);
+say(10 == 10);
+say(10 != 5);
+say(10 <= 5);

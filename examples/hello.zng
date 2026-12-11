@@ -1,0 +1,7 @@
+gKeep name = "Zang";
+gKeep age = 16;
+gKeep active = True;
+
+say("Welcome to $name!");
+say(age);
+say(active);

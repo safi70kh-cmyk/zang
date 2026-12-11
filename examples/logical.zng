@@ -1,0 +1,9 @@
+gKeep age = 16;
+gKeep hasAccount = True;
+
+say(age >= 13 && hasAccount);
+say(age < 13 || hasAccount == False);
+say(!hasAccount);
+say(True || False && False);
+say(!(10 < 5));
+say((10 > 5) && (20 < 30));
