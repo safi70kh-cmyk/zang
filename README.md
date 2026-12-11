@@ -41,3 +41,11 @@ make test
 ## Self-hosting plan
 
 The C implementation is the bootstrap. We will first grow the language features needed to express a lexer, parser, and compiler. Then we will implement the Zang compiler in Zang, compile it with the bootstrap, and test that the resulting compiler can compile its own source.
+
+## Made with Zang
+
+Built something with Zang? Consider adding this to your project:
+
+**Made with Zang**
+
+Help more developers discover the language!
